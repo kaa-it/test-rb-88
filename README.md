@@ -1,4 +1,4 @@
-# Стартер на JavaScript для проекта Stellar Burger
+# Стартер на JavaScript для проекта Stellar Burger2
 
 ## Процедура создания коммита с проверками
 
